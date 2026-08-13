@@ -1,0 +1,432 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ChatGPT//Cronograma UCR II-2026//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Cronograma UCR II-2026
+X-WR-TIMEZONE:America/Costa_Rica
+BEGIN:VEVENT
+UID:2026-08-10-0@ucr-ii-2026
+DTSTAMP:20260813T000552
+DTSTART;TZID=America/Costa_Rica:20260810T100000
+DTEND;TZID=America/Costa_Rica:20260810T130000
+SUMMARY:AQ-0222 Historia III — Introducción / lectura de programas
+DESCRIPTION:Evento del programa académico UCR II-2026.
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-08-10-17@ucr-ii-2026
+DTSTAMP:20260813T000552
+DTSTART;TZID=America/Costa_Rica:20260810T160000
+DTEND;TZID=America/Costa_Rica:20260810T185000
+SUMMARY:AQ-0271 Formulación y Gestión de Proyectos I — Introducción\, revisión del programa y ejercicio generador
+DESCRIPTION:Evento del programa académico UCR II-2026.
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-08-11-35@ucr-ii-2026
+DTSTAMP:20260813T000552
+DTSTART;TZID=America/Costa_Rica:20260811T100000
+DTEND;TZID=America/Costa_Rica:20260811T125000
+SUMMARY:AQ-0300 Instalaciones en los Edificios I — G2 — Lectura del programa + charla introductoria mecánica
+DESCRIPTION:Evento del programa académico UCR II-2026.
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-08-17-1@ucr-ii-2026
+DTSTAMP:20260813T000552
+DTSTART;TZID=America/Costa_Rica:20260817T100000
+DTEND;TZID=America/Costa_Rica:20260817T130000
+SUMMARY:AQ-0222 Historia III — Contexto: concepto de Modernidad y correlato arquitectónico
+DESCRIPTION:Evento del programa académico UCR II-2026.
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-08-17-18@ucr-ii-2026
+DTSTAMP:20260813T000552
+DTSTART;TZID=America/Costa_Rica:20260817T160000
+DTEND;TZID=America/Costa_Rica:20260817T185000
+SUMMARY:AQ-0271 Formulación y Gestión de Proyectos I — Fundamentos de formulación de proyectos y taller de delimitación
+DESCRIPTION:Evento del programa académico UCR II-2026.
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-08-18-36@ucr-ii-2026
+DTSTAMP:20260813T000552
+DTSTART;TZID=America/Costa_Rica:20260818T100000
+DTEND;TZID=America/Costa_Rica:20260818T125000
+SUMMARY:AQ-0300 Instalaciones en los Edificios I — G2 — Trabajo en clase 1 — una planta: tomacorrientes (4%) + diagnóstico + normativa
+DESCRIPTION:Evento del programa académico UCR II-2026.
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-08-24-2@ucr-ii-2026
+DTSTAMP:20260813T000552
+DTSTART;TZID=America/Costa_Rica:20260824T100000
+DTEND;TZID=America/Costa_Rica:20260824T130000
+SUMMARY:AQ-0222 Historia III — Era de las revoluciones: Revoluciones sociales e Industrial\; Romanticismo e Historicismo
+DESCRIPTION:Evento del programa académico UCR II-2026.
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-08-24-19@ucr-ii-2026
+DTSTAMP:20260813T000552
+DTSTART;TZID=America/Costa_Rica:20260824T160000
+DTEND;TZID=America/Costa_Rica:20260824T185000
+SUMMARY:AQ-0271 Formulación y Gestión de Proyectos I — Diseño de investigación aplicada y organización de información (virtual)
+DESCRIPTION:Evento del programa académico UCR II-2026.
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-08-25-37@ucr-ii-2026
+DTSTAMP:20260813T000552
+DTSTART;TZID=America/Costa_Rica:20260825T100000
+DTEND;TZID=America/Costa_Rica:20260825T125000
+SUMMARY:AQ-0300 Instalaciones en los Edificios I — G2 — Trabajo en clase: sistema potable una planta (3%) + QUIZ 1 mecánico (5%)
+DESCRIPTION:Evento del programa académico UCR II-2026.
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-08-31-3@ucr-ii-2026
+DTSTAMP:20260813T000552
+DTSTART;TZID=America/Costa_Rica:20260831T100000
+DTEND;TZID=America/Costa_Rica:20260831T130000
+SUMMARY:AQ-0222 Historia III — Casos de estudio: arquitectura e ingeniería del siglo XIX
+DESCRIPTION:Evento del programa académico UCR II-2026.
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-08-31-20@ucr-ii-2026
+DTSTAMP:20260813T000552
+DTSTART;TZID=America/Costa_Rica:20260831T160000
+DTEND;TZID=America/Costa_Rica:20260831T185000
+SUMMARY:AQ-0271 Formulación y Gestión de Proyectos I — FERIADO — Día de la Persona Negra y la Cultura Afrocostarricense
+DESCRIPTION:Evento del programa académico UCR II-2026.
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-09-01-38@ucr-ii-2026
+DTSTAMP:20260813T000552
+DTSTART;TZID=America/Costa_Rica:20260901T100000
+DTEND;TZID=America/Costa_Rica:20260901T125000
+SUMMARY:AQ-0300 Instalaciones en los Edificios I — G2 — QUIZ 1 eléctrico (NFPA 70) + Trabajo en clase 2: iluminación una planta (4%) / tomacorrientes dos plantas (4%)
+DESCRIPTION:Evento del programa académico UCR II-2026.
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-09-07-4@ucr-ii-2026
+DTSTAMP:20260813T000552
+DTSTART;TZID=America/Costa_Rica:20260907T100000
+DTEND;TZID=America/Costa_Rica:20260907T130000
+SUMMARY:AQ-0222 Historia III — Estéticas finiseculares: Escuela de Chicago\, Art Nouveau y Modernismo
+DESCRIPTION:Evento del programa académico UCR II-2026.
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-09-07-21@ucr-ii-2026
+DTSTAMP:20260813T000552
+DTSTART;TZID=America/Costa_Rica:20260907T160000
+DTEND;TZID=America/Costa_Rica:20260907T185000
+SUMMARY:AQ-0271 Formulación y Gestión de Proyectos I — Caracterización del contexto y programación de indagación
+DESCRIPTION:Evento del programa académico UCR II-2026.
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-09-08-39@ucr-ii-2026
+DTSTAMP:20260813T000552
+DTSTART;TZID=America/Costa_Rica:20260908T100000
+DTEND;TZID=America/Costa_Rica:20260908T125000
+SUMMARY:AQ-0300 Instalaciones en los Edificios I — G2 — Trabajo en clase: sistema potable dos plantas (3%)
+DESCRIPTION:Evento del programa académico UCR II-2026.
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-09-14-5@ucr-ii-2026
+DTSTAMP:20260813T000552
+DTSTART;TZID=America/Costa_Rica:20260914T100000
+DTEND;TZID=America/Costa_Rica:20260914T130000
+SUMMARY:AQ-0222 Historia III — Movimiento Moderno: vanguardias\, manifiestos\, Deutscher Werkbund y Secesión de Viena
+DESCRIPTION:Evento del programa académico UCR II-2026.
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-09-14-22@ucr-ii-2026
+DTSTAMP:20260813T000552
+DTSTART;TZID=America/Costa_Rica:20260914T160000
+DTEND;TZID=America/Costa_Rica:20260914T185000
+SUMMARY:AQ-0271 Formulación y Gestión de Proyectos I — Enfoque sistémico y análisis de participación
+DESCRIPTION:Evento del programa académico UCR II-2026.
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-09-15-40@ucr-ii-2026
+DTSTAMP:20260813T000552
+DTSTART;TZID=America/Costa_Rica:20260915T100000
+DTEND;TZID=America/Costa_Rica:20260915T125000
+SUMMARY:AQ-0300 Instalaciones en los Edificios I — G2 — FERIADO
+DESCRIPTION:Evento del programa académico UCR II-2026.
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-09-21-6@ucr-ii-2026
+DTSTAMP:20260813T000552
+DTSTART;TZID=America/Costa_Rica:20260921T100000
+DTEND;TZID=America/Costa_Rica:20260921T130000
+SUMMARY:AQ-0222 Historia III — PRIMERA PRUEBA PARCIAL
+DESCRIPTION:Evento del programa académico UCR II-2026.
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-09-21-23@ucr-ii-2026
+DTSTAMP:20260813T000552
+DTSTART;TZID=America/Costa_Rica:20260921T160000
+DTEND;TZID=America/Costa_Rica:20260921T185000
+SUMMARY:AQ-0271 Formulación y Gestión de Proyectos I — Síntesis diagnóstica y matrices de análisis
+DESCRIPTION:Evento del programa académico UCR II-2026.
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-09-22-41@ucr-ii-2026
+DTSTAMP:20260813T000552
+DTSTART;TZID=America/Costa_Rica:20260922T100000
+DTEND;TZID=America/Costa_Rica:20260922T125000
+SUMMARY:AQ-0300 Instalaciones en los Edificios I — G2 — Trabajo en clase: aguas residuales una planta (3%) + QUIZ 2 mecánico (5%)
+DESCRIPTION:Evento del programa académico UCR II-2026.
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-09-28-7@ucr-ii-2026
+DTSTAMP:20260813T000552
+DTSTART;TZID=America/Costa_Rica:20260928T100000
+DTEND;TZID=America/Costa_Rica:20260928T130000
+SUMMARY:AQ-0222 Historia III — Entreguerras\; revoluciones sociales en Latinoamérica\; identidad\; Bauhaus\, Le Corbusier\, CIAM\, Aalto y Wright
+DESCRIPTION:Evento del programa académico UCR II-2026.
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-09-28-24@ucr-ii-2026
+DTSTAMP:20260813T000552
+DTSTART;TZID=America/Costa_Rica:20260928T160000
+DTEND;TZID=America/Costa_Rica:20260928T185000
+SUMMARY:AQ-0271 Formulación y Gestión de Proyectos I — AVANCE GRUPAL 1 — exposición\, retroalimentación y entrega
+DESCRIPTION:Evento del programa académico UCR II-2026.
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-09-29-42@ucr-ii-2026
+DTSTAMP:20260813T000552
+DTSTART;TZID=America/Costa_Rica:20260929T100000
+DTEND;TZID=America/Costa_Rica:20260929T125000
+SUMMARY:AQ-0300 Instalaciones en los Edificios I — G2 — Trabajo en clase 3 — dos plantas iluminación (8%) + QUIZ 2 eléctrico (taller experimental)
+DESCRIPTION:Evento del programa académico UCR II-2026.
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-10-05-8@ucr-ii-2026
+DTSTAMP:20260813T000552
+DTSTART;TZID=America/Costa_Rica:20261005T100000
+DTEND;TZID=America/Costa_Rica:20261005T130000
+SUMMARY:AQ-0222 Historia III — Difusión del Movimiento Moderno: Team Ten\, Metabolismo\, utopías y Costa Rica
+DESCRIPTION:Evento del programa académico UCR II-2026.
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-10-05-25@ucr-ii-2026
+DTSTAMP:20260813T000552
+DTSTART;TZID=America/Costa_Rica:20261005T160000
+DTEND;TZID=America/Costa_Rica:20261005T185000
+SUMMARY:AQ-0271 Formulación y Gestión de Proyectos I — Análisis de problemas
+DESCRIPTION:Evento del programa académico UCR II-2026.
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-10-06-43@ucr-ii-2026
+DTSTAMP:20260813T000552
+DTSTART;TZID=America/Costa_Rica:20261006T100000
+DTEND;TZID=America/Costa_Rica:20261006T125000
+SUMMARY:AQ-0300 Instalaciones en los Edificios I — G2 — Trabajo en clase: aguas residuales dos plantas (3%)
+DESCRIPTION:Evento del programa académico UCR II-2026.
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-10-12-9@ucr-ii-2026
+DTSTAMP:20260813T000552
+DTSTART;TZID=America/Costa_Rica:20261012T100000
+DTEND;TZID=America/Costa_Rica:20261012T130000
+SUMMARY:AQ-0222 Historia III — Concepto de Posmodernidad
+DESCRIPTION:Evento del programa académico UCR II-2026.
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-10-12-26@ucr-ii-2026
+DTSTAMP:20260813T000552
+DTSTART;TZID=America/Costa_Rica:20261012T160000
+DTEND;TZID=America/Costa_Rica:20261012T185000
+SUMMARY:AQ-0271 Formulación y Gestión de Proyectos I — Análisis de objetivos
+DESCRIPTION:Evento del programa académico UCR II-2026.
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-10-13-44@ucr-ii-2026
+DTSTAMP:20260813T000552
+DTSTART;TZID=America/Costa_Rica:20261013T100000
+DTEND;TZID=America/Costa_Rica:20261013T125000
+SUMMARY:AQ-0300 Instalaciones en los Edificios I — G2 — Software iluminación DIALux Evo + Trabajo en clase 4 — proyecto final + QUIZ 3 eléctrico (equipos y arquitectura)
+DESCRIPTION:Evento del programa académico UCR II-2026.
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-10-19-10@ucr-ii-2026
+DTSTAMP:20260813T000552
+DTSTART;TZID=America/Costa_Rica:20261019T100000
+DTEND;TZID=America/Costa_Rica:20261019T130000
+SUMMARY:AQ-0222 Historia III — Batalla de las tendencias\; arquitectura\, consumo y globalización
+DESCRIPTION:Evento del programa académico UCR II-2026.
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-10-19-27@ucr-ii-2026
+DTSTAMP:20260813T000552
+DTSTART;TZID=America/Costa_Rica:20261019T160000
+DTEND;TZID=America/Costa_Rica:20261019T185000
+SUMMARY:AQ-0271 Formulación y Gestión de Proyectos I — Análisis y priorización de alternativas
+DESCRIPTION:Evento del programa académico UCR II-2026.
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-10-20-45@ucr-ii-2026
+DTSTAMP:20260813T000552
+DTSTART;TZID=America/Costa_Rica:20261020T100000
+DTEND;TZID=America/Costa_Rica:20261020T125000
+SUMMARY:AQ-0300 Instalaciones en los Edificios I — G2 — Trabajo en clase: sistema pluvial una planta (3%) + QUIZ 3 mecánico (5%) + PRE-ENTREGA trabajo final mecánico (5%)
+DESCRIPTION:Evento del programa académico UCR II-2026.
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-10-26-11@ucr-ii-2026
+DTSTAMP:20260813T000552
+DTSTART;TZID=America/Costa_Rica:20261026T100000
+DTEND;TZID=America/Costa_Rica:20261026T130000
+SUMMARY:AQ-0222 Historia III — Ciudad contemporánea\, crítica arquitectónica y modo atemporal de construir
+DESCRIPTION:Evento del programa académico UCR II-2026.
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-10-26-28@ucr-ii-2026
+DTSTAMP:20260813T000552
+DTSTART;TZID=America/Costa_Rica:20261026T160000
+DTEND;TZID=America/Costa_Rica:20261026T185000
+SUMMARY:AQ-0271 Formulación y Gestión de Proyectos I — Marco lógico y matriz de planificación
+DESCRIPTION:Evento del programa académico UCR II-2026.
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-10-27-46@ucr-ii-2026
+DTSTAMP:20260813T000552
+DTSTART;TZID=America/Costa_Rica:20261027T100000
+DTEND;TZID=America/Costa_Rica:20261027T125000
+SUMMARY:AQ-0300 Instalaciones en los Edificios I — G2 — PRE-ENTREGA ELÉCTRICA — trabajo final (5%) + repaso DIALux Evo
+DESCRIPTION:Evento del programa académico UCR II-2026.
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-11-02-12@ucr-ii-2026
+DTSTAMP:20260813T000552
+DTSTART;TZID=America/Costa_Rica:20261102T100000
+DTEND;TZID=America/Costa_Rica:20261102T130000
+SUMMARY:AQ-0222 Historia III — Arquitectura contemporánea: del Starchitect a la visión sistémica
+DESCRIPTION:Evento del programa académico UCR II-2026.
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-11-02-29@ucr-ii-2026
+DTSTAMP:20260813T000552
+DTSTART;TZID=America/Costa_Rica:20261102T160000
+DTEND;TZID=America/Costa_Rica:20261102T185000
+SUMMARY:AQ-0271 Formulación y Gestión de Proyectos I — AVANCE GRUPAL 2 — exposición\, retroalimentación y entrega (virtual)
+DESCRIPTION:Evento del programa académico UCR II-2026.
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-11-03-47@ucr-ii-2026
+DTSTAMP:20260813T000552
+DTSTART;TZID=America/Costa_Rica:20261103T100000
+DTEND;TZID=America/Costa_Rica:20261103T125000
+SUMMARY:AQ-0300 Instalaciones en los Edificios I — G2 — Trabajo en clase: sistema pluvial dos plantas (3%)
+DESCRIPTION:Evento del programa académico UCR II-2026.
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-11-09-13@ucr-ii-2026
+DTSTAMP:20260813T000552
+DTSTART;TZID=America/Costa_Rica:20261109T100000
+DTEND;TZID=America/Costa_Rica:20261109T130000
+SUMMARY:AQ-0222 Historia III — SEGUNDA PRUEBA PARCIAL
+DESCRIPTION:Evento del programa académico UCR II-2026.
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-11-09-30@ucr-ii-2026
+DTSTAMP:20260813T000552
+DTSTART;TZID=America/Costa_Rica:20261109T160000
+DTEND;TZID=America/Costa_Rica:20261109T185000
+SUMMARY:AQ-0271 Formulación y Gestión de Proyectos I — Teoría de cambio
+DESCRIPTION:Evento del programa académico UCR II-2026.
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-11-10-48@ucr-ii-2026
+DTSTAMP:20260813T000552
+DTSTART;TZID=America/Costa_Rica:20261110T100000
+DTEND;TZID=America/Costa_Rica:20261110T125000
+SUMMARY:AQ-0300 Instalaciones en los Edificios I — G2 — Clase 6 eléctrico: esquema básico de tablero y circuitos + evaluación docente
+DESCRIPTION:Evento del programa académico UCR II-2026.
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-11-16-14@ucr-ii-2026
+DTSTAMP:20260813T000552
+DTSTART;TZID=America/Costa_Rica:20261116T100000
+DTEND;TZID=America/Costa_Rica:20261116T130000
+SUMMARY:AQ-0222 Historia III — Arquitectura contemporánea: sostenibilidad e identidad\; gira local/UNAM
+DESCRIPTION:Evento del programa académico UCR II-2026.
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-11-16-31@ucr-ii-2026
+DTSTAMP:20260813T000552
+DTSTART;TZID=America/Costa_Rica:20261116T160000
+DTEND;TZID=America/Costa_Rica:20261116T185000
+SUMMARY:AQ-0271 Formulación y Gestión de Proyectos I — Plan operativo preliminar (virtual)
+DESCRIPTION:Evento del programa académico UCR II-2026.
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-11-17-49@ucr-ii-2026
+DTSTAMP:20260813T000552
+DTSTART;TZID=America/Costa_Rica:20261117T100000
+DTEND;TZID=America/Costa_Rica:20261117T125000
+SUMMARY:AQ-0300 Instalaciones en los Edificios I — G2 — ENTREGA FINAL MECÁNICA — 12%
+DESCRIPTION:Evento del programa académico UCR II-2026.
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-11-23-15@ucr-ii-2026
+DTSTAMP:20260813T000552
+DTSTART;TZID=America/Costa_Rica:20261123T100000
+DTEND;TZID=America/Costa_Rica:20261123T130000
+SUMMARY:AQ-0222 Historia III — PROYECTO FINAL
+DESCRIPTION:Evento del programa académico UCR II-2026.
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-11-23-32@ucr-ii-2026
+DTSTAMP:20260813T000552
+DTSTART;TZID=America/Costa_Rica:20261123T160000
+DTEND;TZID=America/Costa_Rica:20261123T185000
+SUMMARY:AQ-0271 Formulación y Gestión de Proyectos I — PRESENTACIONES FINALES + ENTREGA FINAL
+DESCRIPTION:Evento del programa académico UCR II-2026.
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-11-24-50@ucr-ii-2026
+DTSTAMP:20260813T000552
+DTSTART;TZID=America/Costa_Rica:20261124T100000
+DTEND;TZID=America/Costa_Rica:20261124T125000
+SUMMARY:AQ-0300 Instalaciones en los Edificios I — G2 — ENTREGA FINAL ELÉCTRICA — 12%
+DESCRIPTION:Evento del programa académico UCR II-2026.
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-11-30-16@ucr-ii-2026
+DTSTAMP:20260813T000552
+DTSTART;TZID=America/Costa_Rica:20261130T100000
+DTEND;TZID=America/Costa_Rica:20261130T130000
+SUMMARY:AQ-0222 Historia III — AMPLIACIONES / CIERRE
+DESCRIPTION:Evento del programa académico UCR II-2026.
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-11-30-33@ucr-ii-2026
+DTSTAMP:20260813T000552
+DTSTART;TZID=America/Costa_Rica:20261130T160000
+DTEND;TZID=America/Costa_Rica:20261130T185000
+SUMMARY:AQ-0271 Formulación y Gestión de Proyectos I — Devolución general\, evaluación del proceso y orientación para ampliación
+DESCRIPTION:Evento del programa académico UCR II-2026.
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-01-51@ucr-ii-2026
+DTSTAMP:20260813T000552
+DTSTART;TZID=America/Costa_Rica:20261201T100000
+DTEND;TZID=America/Costa_Rica:20261201T125000
+SUMMARY:AQ-0300 Instalaciones en los Edificios I — G2 — Semana de entrega final Talleres de Diseño
+DESCRIPTION:Evento del programa académico UCR II-2026.
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-07-34@ucr-ii-2026
+DTSTAMP:20260813T000552
+DTSTART;TZID=America/Costa_Rica:20261207T160000
+DTEND;TZID=America/Costa_Rica:20261207T185000
+SUMMARY:AQ-0271 Formulación y Gestión de Proyectos I — Entrega de ampliación\, si corresponde (virtual)
+DESCRIPTION:Evento del programa académico UCR II-2026.
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-08-52@ucr-ii-2026
+DTSTAMP:20260813T000552
+DTSTART;TZID=America/Costa_Rica:20261208T100000
+DTEND;TZID=America/Costa_Rica:20261208T125000
+SUMMARY:AQ-0300 Instalaciones en los Edificios I — G2 — AMPLIACIÓN
+DESCRIPTION:Evento del programa académico UCR II-2026.
+END:VEVENT
+END:VCALENDAR
